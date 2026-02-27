@@ -16,7 +16,7 @@ app.add_middleware(
 # 🔥 HuggingFace Model
 HUGGINGFACE_API = "https://router.huggingface.co/hf-inference/models/runwayml/stable-diffusion-v1-5"
 # ⚠ Apna token yaha paste karo
-HF_TOKEN = "hf_YOUR_REAL_TOKEN"
+HF_TOKEN = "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"
 
 
 @app.post("/generate")
